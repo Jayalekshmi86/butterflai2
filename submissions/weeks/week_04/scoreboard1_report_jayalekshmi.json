@@ -1,0 +1,170 @@
+{
+  "student": "Jayalekshmi",
+  "variant": "emission-direct__width-amplitude",
+  "kind": "candidate",
+  "question": "the same, with ties reverted to the baseline value",
+  "spec": {
+    "shape": "gamma",
+    "pooling": "shared",
+    "drift": "exponential",
+    "profile": "gaussian",
+    "width": "amplitude",
+    "gate": "none",
+    "emission": "direct"
+  },
+  "changed_knobs": {
+    "width": "amplitude",
+    "emission": "direct"
+  },
+  "fitted_parameters": 25,
+  "held_out_nll_per_hemicycle_year": -26.11896642277201,
+  "between_hemicycle_spread": 18.210832929032616,
+  "held_out_per_hemicycle": {
+    "12N": -3.761282582482255,
+    "12S": -3.9774243968031575,
+    "13N": -10.80407436396531,
+    "13S": -19.102867502884397,
+    "14N": -2.4014469949564123,
+    "14S": -1.3556410904778753,
+    "15N": -14.917349468852748,
+    "15S": -16.596964096496162,
+    "17N": -33.98021880290397,
+    "17S": -36.50168538990301,
+    "18N": -52.65898124662685,
+    "18S": -45.80686542581373,
+    "19N": -61.6012745976352,
+    "19S": -44.173963163004736,
+    "21N": -34.1417553042253,
+    "21S": -33.523244335750995,
+    "23N": -26.217177733877133,
+    "23S": -28.619179113236978
+  },
+  "paired_vs_baseline": {
+    "mean": -0.6931086530935883,
+    "se": 0.2708700005286754,
+    "median": -0.24423036789419506,
+    "better": 15,
+    "of": 18
+  },
+  "ks_median": 0.04696098229868305,
+  "ks_not_rejected": 8,
+  "ks_per_hemicycle": {
+    "12N": 0.032016446337170434,
+    "12S": 0.06489418020333826,
+    "13N": 0.087725925462801,
+    "13S": 0.03169893430948262,
+    "14N": 0.08841473421403073,
+    "14S": 0.14216810427833415,
+    "15N": 0.07416606131275183,
+    "15S": 0.02437544420809934,
+    "17N": 0.032013772643113225,
+    "17S": 0.06890998232251211,
+    "18N": 0.07578841810910264,
+    "18S": 0.013123435397700223,
+    "19N": 0.1150480961304125,
+    "19S": 0.035532649152809015,
+    "21N": 0.03567076037512884,
+    "21S": 0.04998449761135537,
+    "23N": 0.032994846315252624,
+    "23S": 0.043937466986010726
+  },
+  "in_sample_nll_per_hemicycle_year": -26.963991712251087,
+  "count_error_percent": 10.565391550886359,
+  "plausibility": {
+    "cycle": 19,
+    "rows": [
+      {
+        "hemicycle": "19N",
+        "observed": 1590,
+        "predicted": 1444.2103421520737,
+        "simulated": 1445,
+        "centroid_obs": 17.16069182389937,
+        "centroid_model": 15.211267742795219,
+        "spread_obs": 8.507418494423913,
+        "spread_model": 7.783590694343506,
+        "a_hc": 73595.75098237085,
+        "rate_max": 14.751804656595116
+      },
+      {
+        "hemicycle": "19S",
+        "observed": 1121,
+        "predicted": 1255.0897852076487,
+        "simulated": 1197,
+        "centroid_obs": 16.36842105263158,
+        "centroid_model": 15.070249829448763,
+        "spread_obs": 7.604571117406902,
+        "spread_model": 7.5462204320419835,
+        "a_hc": 67051.12585854552,
+        "rate_max": 13.439975779402976
+      }
+    ]
+  },
+  "protocol": {
+    "method": "leave-one-cycle-out",
+    "held_out_unit": "one complete solar cycle, both hemispheres",
+    "held_out_unit_contributed": [
+      "its own time-origin alignment",
+      "its area-record amplitude"
+    ],
+    "shape_parameters": "estimated from training cycles only",
+    "amplitude_source": "area record",
+    "clock": "held-out shift fitted from its own events; shared drift timescale from training fold",
+    "observation_window": [
+      -6.0,
+      11.0
+    ],
+    "latitude_domain": [
+      0.0,
+      60.0
+    ],
+    "mesh": [
+      201,
+      241
+    ],
+    "conditional": false
+  },
+  "fingerprint": {
+    "recipe": {
+      "mesh": [
+        201,
+        241
+      ],
+      "domain": [
+        0.0,
+        60.0
+      ],
+      "window": [
+        -6.0,
+        11.0
+      ],
+      "folds": [
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23
+      ],
+      "withheld": [
+        16,
+        20,
+        22
+      ],
+      "analysis_set": [
+        12,
+        23,
+        30.0
+      ],
+      "gauge": [
+        1.0,
+        1.0,
+        15.0
+      ],
+      "headline_amplitude": "area record"
+    },
+    "digest": "5e55384fbc54"
+  }
+}
